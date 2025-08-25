@@ -22,7 +22,6 @@ public class MainActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
 
-        // Handle system bars (status/nav bar padding)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -42,7 +41,7 @@ public class MainActivity extends AppCompatActivity {
                 if (nama.isEmpty() || NIM.isEmpty()) {
                     Toast.makeText(MainActivity.this, "Mohon masukkan nama dan NIM Anda.", Toast.LENGTH_SHORT).show();
                 } else {
-                    // Show entered email + password
+
                     String message = "Nama: " + nama + "\nNIM: " + NIM;
                     Toast.makeText(MainActivity.this, message, Toast.LENGTH_LONG).show();
                 }
