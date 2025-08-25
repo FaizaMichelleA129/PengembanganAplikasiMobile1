@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/backgroundd"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="333dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="247dp"
+        android:src="@drawable/circlebg" />
+
+    <ImageView
+        android:layout_width="393dp"
+        android:layout_height="217dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="13dp"
+        android:src="@drawable/logoub" />
+
+    <EditText
+        android:id="@+id/emailinputt"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="300dp"
+        android:background="@drawable/input"
+        android:backgroundTint="@color/white"
+        android:hint="Name"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textColor="#b743bc"
+        android:textColorHint="#b743bc" />
+
+    <EditText
+        android:id="@+id/passwordd"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/emailinputt"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/input"
+        android:backgroundTint="@color/white"
+        android:hint="NIM"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textColor="#b743bc"
+        android:textColorHint="#b743bc" />
+
+    <Button
+        android:id="@+id/login"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/passwordd"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#b743bc"
+        android:padding="16dp"
+        android:text="Login"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+</RelativeLayout>
